@@ -50,3 +50,7 @@ build-backend = "pdm.backend"
 
 [tool.pdm]
 distribution = true
+
+[tool.ruff.lint]
+# Preserve the pre-0.16 default rules; enable additional rule families explicitly.
+select = ["E4", "E7", "E9", "F"]
